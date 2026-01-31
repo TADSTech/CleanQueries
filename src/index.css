@@ -1,0 +1,47 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --code-bg: #1e1e3f;
+  --code-text: #e2e8f0;
+}
+
+.dark {
+  --code-bg: #0d1117;
+}
+
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+}
+
+.sql-keyword { color: #c792ea; font-weight: 500; }
+.sql-function { color: #82aaff; }
+.sql-string { color: #c3e88d; }
+.sql-number { color: #f78c6c; }
+.sql-comment { color: #676e95; font-style: italic; }
+.sql-operator { color: #89ddff; }
+
+.code-editor {
+  background: var(--code-bg);
+  color: var(--code-text);
+  font-family: 'JetBrains Mono', 'Fira Code', monospace;
+}
+
+.scrollbar-thin::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.scrollbar-thin::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.scrollbar-thin::-webkit-scrollbar-thumb {
+  background: #4a5568;
+  border-radius: 3px;
+}
+
+.scrollbar-thin::-webkit-scrollbar-thumb:hover {
+  background: #718096;
+}
